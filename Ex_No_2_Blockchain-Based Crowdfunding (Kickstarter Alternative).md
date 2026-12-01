@@ -69,11 +69,16 @@ If the goal is met, the creator can withdraw funds.
 
 If the goal is not met, contributors can claim a refund.
 
-
 # High-Level Overview:
 Teaches decentralized fundraising.
 
-
 Avoids fraud by ensuring funds are only transferred if the goal is met.
 
+# Output
+<img width="1917" height="997" alt="image" src="https://github.com/user-attachments/assets/537891e7-4977-4e1e-9423-ab7361090944" />
+
+<img width="1534" height="798" alt="image" src="https://github.com/user-attachments/assets/e781fd03-ba6f-4eb1-a25d-0b267bd1ca4a" />
+
+
 # RESULT: 
+Thus,a decentralized crowdfunding platform has been created and succesfully executed
